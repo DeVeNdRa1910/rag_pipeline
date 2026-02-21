@@ -3,3 +3,13 @@ langchain_core
 langchain_community
 pypdf
 pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+numpy 
+scikit-learn 
+langchain-groq
+python-dotenv
+typesense
+langchain_openai
+langgraph
